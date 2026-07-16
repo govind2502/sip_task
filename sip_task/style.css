@@ -1,0 +1,84 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f8fc;
+}
+
+header{
+    background:#0b7dda;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.hero{
+    height:80vh;
+    background:url('qq.avif')
+    center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:black;
+    text-align:center;
+}
+
+.container{
+    text-align:center;
+    margin-top:100px;
+}
+
+button{
+    background:#0b7dda;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#065fa5;
+}
+
+.card{
+    width:350px;
+    background:rgb(255, 255, 255);
+    margin:15px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px lightgray;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.form-box{
+    width:400px;
+    margin:auto;
+    margin-top:50px;
+    background:bisque;
+    padding:30px;
+    border-radius:10px;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+    margin-bottom:15px;
+}
+
+table{
+    width:80%;
+    margin:auto;
+    border-collapse:collapse;
+    background:pink;
+}
+
+th,td{
+    border:1px solid lightgray;
+    padding:15px;
+    text-align:center;
+}
+
+h1{
+    text-align:center;
+}
